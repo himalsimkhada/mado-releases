@@ -31,7 +31,7 @@ Mado has no accounts and no tracking, and it doesn't host, list or recommend any
 
 ## What it doesn't do
 
-- Videos with DRM (Netflix, Disney+ and similar) don't play in Mado's player and can't be downloaded.
+- Videos with copy protection (DRM) don't play in Mado's player and can't be downloaded.
 - It won't work on every site.
 
 You're responsible for the sites you visit and for respecting their terms and copyright.
