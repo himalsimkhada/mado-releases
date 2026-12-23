@@ -1,0 +1,23 @@
+{
+  "name": "Mado",
+  "subtitle": "Watch any site's videos in your own player.",
+  "website": "https://github.com/himalsimkhada/mado-releases",
+  "iconURL": "https://raw.githubusercontent.com/himalsimkhada/mado-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "Mado",
+      "bundleIdentifier": "com.himalsimkhada.mado",
+      "developerName": "Himal Simkhada",
+      "subtitle": "Watch any site's videos in your own player.",
+      "localizedDescription": "Open a website, and Mado plays its videos in a clean player of its own, with ads blocked, subtitles, episode buttons and downloads. Videos with DRM aren't supported.",
+      "iconURL": "https://raw.githubusercontent.com/himalsimkhada/mado-releases/main/icon.png",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": []
+    }
+  ],
+  "news": []
+}
