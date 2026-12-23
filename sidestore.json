@@ -18,6 +18,16 @@
       },
       "versions": [
         {
+          "version": "0.4.4",
+          "buildVersion": "0.4.4",
+          "date": "2026-12-23T16:25:35Z",
+          "localizedDescription": "Skip intro and Skip outro on sites that say where these are. Liquid glass can be turned off, or set to Clear, Regular, Frosted or Custom. See your subtitles at their real size while you change them. Simpler Settings with a back button, and larger icons in the top bar. Sideways, the clock and the empty space at the top are gone.",
+          "downloadURL": "https://github.com/himalsimkhada/mado-releases/releases/download/v0.4.4/Mado.ipa",
+          "size": 6369151,
+          "sha256": "f29334edfbc438026c369b034a6bfdfe6b656da9da83fa893a097c53f6d2405e",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.3",
           "buildVersion": "0.4.3",
           "date": "2026-12-23T15:50:28Z",
