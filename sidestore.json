@@ -16,7 +16,18 @@
         "entitlements": [],
         "privacy": {}
       },
-      "versions": []
+      "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "0.4.2",
+          "date": "2026-12-23T15:36:32Z",
+          "localizedDescription": "Episode buttons inside embedded players, more subtitles to choose from, and going back to an earlier episode works.",
+          "downloadURL": "https://github.com/himalsimkhada/mado-releases/releases/download/v0.4.2/Mado.ipa",
+          "size": 6337241,
+          "sha256": "0226900aac3655ce37f2e737b3d56837586655328e87ff4bdd673c22b6bd5bda",
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "news": []
