@@ -18,6 +18,16 @@
       },
       "versions": [
         {
+          "version": "0.4.6",
+          "buildVersion": "0.4.6",
+          "date": "2026-12-23T17:24:30Z",
+          "localizedDescription": "Sound keeps playing when you lock the phone or open another app, with the episode shown on the lock screen. New sleep timer: 15 to 60 minutes, or the end of the episode. Optional background play for websites, off by default. Websites keep their sound after you unlock the phone.",
+          "downloadURL": "https://github.com/himalsimkhada/mado-releases/releases/download/v0.4.6/Mado.ipa",
+          "size": 6387243,
+          "sha256": "54480e08916c91e5cf7a78a6d01e34726403b1022e3ed7c6d44b79c7fe8ec5d4",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.5",
           "buildVersion": "0.4.5",
           "date": "2026-12-23T16:48:12Z",
