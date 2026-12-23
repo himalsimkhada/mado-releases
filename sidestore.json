@@ -18,6 +18,16 @@
       },
       "versions": [
         {
+          "version": "0.4.3",
+          "buildVersion": "0.4.3",
+          "date": "2026-12-23T15:50:28Z",
+          "localizedDescription": "Mado now tells you on the home screen when a new version is out. Subtitles start in English when a video has them.",
+          "downloadURL": "https://github.com/himalsimkhada/mado-releases/releases/download/v0.4.3/Mado.ipa",
+          "size": 6340604,
+          "sha256": "da4bcf6d501ba74288844d5b1a4a00a697c405e42424b27748ed8833f0190a4a",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.2",
           "buildVersion": "0.4.2",
           "date": "2026-12-23T15:36:32Z",
