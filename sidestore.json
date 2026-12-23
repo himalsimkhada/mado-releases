@@ -18,6 +18,16 @@
       },
       "versions": [
         {
+          "version": "0.4.5",
+          "buildVersion": "0.4.5",
+          "date": "2026-12-23T16:48:12Z",
+          "localizedDescription": "Subtitles: when a site's subtitle file doesn't load, Mado now uses the next one by itself, and the one you picked stays on. Files without a name are called Subtitles. Skip intro only shows together with the other controls, and the controls also hide when a video was slow to start.",
+          "downloadURL": "https://github.com/himalsimkhada/mado-releases/releases/download/v0.4.5/Mado.ipa",
+          "size": 6358143,
+          "sha256": "4f508fdc812e6dbef9a9e987f5f568ad432cda3992d044c54deb4804177ab5e8",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.4",
           "buildVersion": "0.4.4",
           "date": "2026-12-23T16:25:35Z",
