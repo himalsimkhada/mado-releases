@@ -18,6 +18,16 @@
       },
       "versions": [
         {
+          "version": "0.4.7",
+          "buildVersion": "0.4.7",
+          "date": "2026-12-24T14:20:04Z",
+          "localizedDescription": "Previous and next episode on the lock screen. My sites keeps the exact page you starred, and you can star several pages of one site. Choose your own sleep timer time in Settings.",
+          "downloadURL": "https://github.com/himalsimkhada/mado-releases/releases/download/v0.4.7/Mado.ipa",
+          "size": 6387850,
+          "sha256": "a7c8811fddee121282e8966c4445d441bb9740906e490d8076b62553a82c005a",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.6",
           "buildVersion": "0.4.6",
           "date": "2026-12-23T17:24:30Z",
