@@ -18,6 +18,16 @@
       },
       "versions": [
         {
+          "version": "0.4.8",
+          "buildVersion": "0.4.8",
+          "date": "2026-12-24T14:36:02Z",
+          "localizedDescription": "Download songs from pages with plain audio files, and make your own playlists. Songs play in the background with lock-screen controls.",
+          "downloadURL": "https://github.com/himalsimkhada/mado-releases/releases/download/v0.4.8/Mado.ipa",
+          "size": 6433648,
+          "sha256": "62a54b21369473309ff69278dbe8bb9718790f6c46c898e2bc89e3d84b2a3616",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.7",
           "buildVersion": "0.4.7",
           "date": "2026-12-24T14:20:04Z",
